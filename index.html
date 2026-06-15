@@ -91,6 +91,34 @@
 
   footer.ft{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
 
+  /* survey demo */
+  .demo{background:var(--ink);}
+  .demo h2{color:#fff;}
+  .demo .kicker{color:var(--violet-2);}
+  .demo .sub{color:#C9C3E0;font-size:17px;max-width:62ch;margin-bottom:32px;}
+  .demo-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;}
+  @media(max-width:820px){.demo-grid{grid-template-columns:1fr;}}
+  .survey{background:#F4F3F8;border-radius:20px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.34);}
+  .card2{background:#fff;border:1px solid #ECE9F5;border-radius:14px;padding:26px 24px;}
+  .steps{display:flex;align-items:center;justify-content:center;gap:7px;margin-bottom:20px;font-size:11px;color:#9a95ad;flex-wrap:wrap;}
+  .steps b{color:var(--purple);}
+  .survey h3{text-align:center;font-size:21px;font-weight:800;color:#1A1530;letter-spacing:-.01em;}
+  .stxt{text-align:center;font-size:13.5px;color:#7a7590;margin:7px auto 20px;max-width:36ch;line-height:1.4;}
+  .survey label{display:block;font-size:14px;font-weight:700;margin:16px 0 7px;color:#1A1530;}
+  .survey label .req{color:#b6b1c8;font-weight:500;font-size:12px;}
+  .inp{border:1px solid #ddd8ea;border-radius:9px;padding:11px 13px;font-size:14px;color:#b3aec4;background:#fff;}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;}
+  .pill{border:1px solid #ddd8ea;border-radius:9px;padding:9px 13px;font-size:13px;color:#3a3550;background:#fff;font-weight:500;}
+  .pill.on{border-color:var(--violet);background:#F4F0FF;color:var(--purple);font-weight:700;}
+  .cont{margin-top:22px;background:var(--grad);color:#fff;border-radius:10px;padding:14px;font-size:15px;font-weight:700;text-align:center;}
+  .nothx{text-align:center;font-size:13px;color:#9a95ad;margin-top:13px;}
+  .byspark{text-align:center;font-size:11px;color:#b3aec4;margin-top:14px;}
+  .demo-notes{display:flex;flex-direction:column;gap:15px;}
+  .dnote{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:18px 20px;}
+  .dnote .tag{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#C4B5FD;}
+  .dnote h4{color:#fff;font-size:15.5px;font-weight:800;margin:5px 0 5px;}
+  .dnote p{color:#C9C3E0;font-size:14px;margin:0;line-height:1.5;}
+
   .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease;}
   .reveal.in{opacity:1;transform:none;}
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
@@ -160,6 +188,39 @@
     <p><strong>1. Completion more than doubled to 65%+.</strong> Because the survey sits inside a "complete your free subscription" open loop and previews the welcome offers subscribers unlock by finishing, people actually finish. It beat Typeform <em>and</em> beehiiv's survey tool.</p>
     <p><strong>2. AI enrichment killed the boring questions.</strong> Role, company size, location, all filled in automatically. The founder now asks just 3–4 real questions and gets the full picture on every subscriber by default.</p>
     <p><strong>3. It surfaces sponsors automatically.</strong> SparkLoop enriches every subscriber and flags the 1–2% who'd be a great fit to sponsor the newsletter, leads the founder would never have caught by hand. Closing ~10% of them puts Grow My Newsletter on track for <span class="em">$50–60K in extra sponsorship revenue this year</span>.</p>
+  </div>
+</section>
+
+<section class="body demo">
+  <div class="wrap reveal">
+    <div class="kicker">See it in action</div>
+    <h2>The exact survey that doubled completion.</h2>
+    <p class="sub">Not a separate Typeform on another page, a native step in the signup, framed as finishing your subscription and unlocking welcome offers. That's why people actually complete it.</p>
+    <div class="demo-grid">
+      <div class="survey">
+        <div class="card2">
+          <div class="steps">Subscribe ✓&nbsp;·&nbsp;Discover ✓&nbsp;·&nbsp;<b>Profile</b>&nbsp;·&nbsp;Welcome offers</div>
+          <h3>Complete your free subscription</h3>
+          <div class="stxt">Add your missing profile details and unlock our subscriber-only welcome offers.</div>
+          <label>What's your name? <span class="req">required</span></label>
+          <div class="inp">Your answer…</div>
+          <label>What's your newsletter? <span class="req">required</span></label>
+          <div class="inp">Your answer…</div>
+          <label>How big is your newsletter? <span class="req">optional</span></label>
+          <div class="pills"><span class="pill">&lt; 1K</span><span class="pill on">1K–5K</span><span class="pill">5K–20K</span><span class="pill">20K–50K</span><span class="pill">50K–100K</span><span class="pill">&gt; 100K</span></div>
+          <label>Want to learn about ways to partner with us?</label>
+          <div class="pills"><span class="pill on">yes please!</span><span class="pill">not relevant for me</span></div>
+          <div class="cont">Continue →</div>
+          <div class="nothx">No thanks →</div>
+          <div class="byspark">✦ by SparkLoop</div>
+        </div>
+      </div>
+      <div class="demo-notes">
+        <div class="dnote reveal"><span class="tag">Why it converts</span><h4>“Complete your subscription”</h4><p>Framed as an open loop people want to finish, not optional homework on a separate site.</p></div>
+        <div class="dnote reveal"><span class="tag">Why it converts</span><h4>Welcome offers as the reward</h4><p>Subscribers can see what they unlock by finishing, so 65%+ do, vs 30% on Typeform.</p></div>
+        <div class="dnote reveal"><span class="tag">The money question</span><h4>“Ways to partner with us?”</h4><p>One quiet line that builds a list of potential sponsors, on top of the AI that auto-surfaces them.</p></div>
+      </div>
+    </div>
   </div>
 </section>
 
